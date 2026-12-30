@@ -34,6 +34,18 @@ if ($name === '' || (strlen(preg_replace('/\D/', '', $phone)) < 8 && !$okMail)) 
 $subject = str_replace("\n", ' ', clean($_POST['_page'] ?? '', 120)) ?: 'Website enquiry';
 $subject .= ' - ' . str_replace("\n", ' ', $name);
 $body = implode("\n", $lines) . "\n\nSent from aashisu.com on " . (new DateTime('now', new DateTimeZone('Asia/Kolkata')))->format('d M Y, h:i A') . " IST\n";
+
+/* Aashisu's own Google Sheet, when it is set up. The address and key live outside the website folder. */
+$cfg = @include dirname(__DIR__) . '/aashisu-private/leads.php';
+if (is_array($cfg) && !empty($cfg['url'])) {
+    $row = ['key' => $cfg['key'], 'form' => clean($_POST['_page'] ?? '', 120), 'name' => $name, 'phone' => $phone, 'email' => $okMail ? $email : '',
+            'about' => clean($_POST['Business'] ?? $_POST['About'] ?? $_POST['Event'] ?? $_POST['Type'] ?? '', 120), 'text' => implode("\n", $lines), 'page' => clean($_SERVER['HTTP_REFERER'] ?? '', 200)];
+    $c = curl_init($cfg['url']);
+    curl_setopt_array($c, [CURLOPT_POST => true, CURLOPT_POSTFIELDS => json_encode($row, JSON_UNESCAPED_UNICODE), CURLOPT_HTTPHEADER => ['Content-Type: application/json'], CURLOPT_RETURNTRANSFER => true, CURLOPT_FOLLOWLOCATION => true, CURLOPT_TIMEOUT => 20]);
+    $r = json_decode((string) curl_exec($c), true); curl_close($c);
+    if (!empty($r['ok'])) done(200, true);
+    /* sheet not reachable: fall through to the plain email so the enquiry is not lost */
+}
 $head = ['From' => 'Aashisu website <' . FROM . '>', 'MIME-Version' => '1.0', 'Content-Type' => 'text/plain; charset=utf-8', 'Content-Transfer-Encoding' => '8bit'];
 if ($okMail) $head['Reply-To'] = $email;
 $sent = mail(TO, mb_encode_mimeheader($subject, 'UTF-8'), $body, $head, '-f' . FROM);

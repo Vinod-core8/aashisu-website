@@ -1,2 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://aashisu.com/</loc><lastmod>2026-12-28</lastmod></url><url><loc>https://aashisu.com/events/</loc><lastmod>2026-12-28</lastmod></url><url><loc>https://aashisu.com/blog/</loc><lastmod>2026-12-28</lastmod></url><url><loc>https://aashisu.com/blog/wedding-planning-checklist-bengaluru/</loc><lastmod>2026-12-28</lastmod></url><url><loc>https://aashisu.com/blog/event-permissions-music-rules-bengaluru/</loc><lastmod>2026-12-28</lastmod></url><url><loc>https://aashisu.com/blog/wedding-photography-videography-questions/</loc><lastmod>2026-12-28</lastmod></url><url><loc>https://aashisu.com/blog/e-khata-bengaluru-how-to-apply/</loc><lastmod>2026-12-28</lastmod></url><url><loc>https://aashisu.com/blog/documents-to-check-before-buying-flat-bengaluru/</loc><lastmod>2026-12-28</lastmod></url><url><loc>https://aashisu.com/blog/stamp-duty-registration-charges-karnataka/</loc><lastmod>2026-12-28</lastmod></url><url><loc>https://aashisu.com/blog/new-indane-lpg-connection-documents/</loc><lastmod>2026-12-28</lastmod></url><url><loc>https://aashisu.com/blog/lpg-safety-at-home-gas-leak/</loc><lastmod>2026-12-28</lastmod></url><url><loc>https://aashisu.com/blog/lpg-cylinder-sizes-home-business/</loc><lastmod>2026-12-28</lastmod></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<url><loc>https://aashisu.com/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://aashisu.com/events/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://aashisu.com/estates/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://aashisu.com/indane-lpg/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://aashisu.com/businesses/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://aashisu.com/about/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://aashisu.com/leadership/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://aashisu.com/contact/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://aashisu.com/privacy-policy/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://aashisu.com/blog/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://aashisu.com/blog/wedding-planning-checklist-bengaluru/</loc><lastmod>2026-12-28</lastmod><image:image><image:loc>https://aashisu.com/media/blog-wedding-planning-checklist-bengaluru.jpg</image:loc></image:image></url>
+<url><loc>https://aashisu.com/blog/event-permissions-music-rules-bengaluru/</loc><lastmod>2026-12-28</lastmod><image:image><image:loc>https://aashisu.com/media/blog-event-permissions-music-rules-bengaluru.jpg</image:loc></image:image></url>
+<url><loc>https://aashisu.com/blog/wedding-photography-videography-questions/</loc><lastmod>2026-12-28</lastmod><image:image><image:loc>https://aashisu.com/media/blog-wedding-photography-videography-questions.jpg</image:loc></image:image></url>
+<url><loc>https://aashisu.com/blog/e-khata-bengaluru-how-to-apply/</loc><lastmod>2026-12-28</lastmod><image:image><image:loc>https://aashisu.com/media/blog-e-khata-bengaluru-how-to-apply.jpg</image:loc></image:image></url>
+<url><loc>https://aashisu.com/blog/documents-to-check-before-buying-flat-bengaluru/</loc><lastmod>2026-12-28</lastmod><image:image><image:loc>https://aashisu.com/media/blog-documents-to-check-before-buying-flat-bengaluru.jpg</image:loc></image:image></url>
+<url><loc>https://aashisu.com/blog/stamp-duty-registration-charges-karnataka/</loc><lastmod>2026-12-28</lastmod><image:image><image:loc>https://aashisu.com/media/blog-stamp-duty-registration-charges-karnataka.jpg</image:loc></image:image></url>
+<url><loc>https://aashisu.com/blog/new-indane-lpg-connection-documents/</loc><lastmod>2026-12-28</lastmod><image:image><image:loc>https://aashisu.com/media/blog-new-indane-lpg-connection-documents.jpg</image:loc></image:image></url>
+<url><loc>https://aashisu.com/blog/lpg-safety-at-home-gas-leak/</loc><lastmod>2026-12-28</lastmod><image:image><image:loc>https://aashisu.com/media/blog-lpg-safety-at-home-gas-leak.jpg</image:loc></image:image></url>
+<url><loc>https://aashisu.com/blog/lpg-cylinder-sizes-home-business/</loc><lastmod>2026-12-28</lastmod><image:image><image:loc>https://aashisu.com/media/blog-lpg-cylinder-sizes-home-business.jpg</image:loc></image:image></url>
+<url><loc>https://aashisu.com/blog/how-to-book-indane-refill-bengaluru/</loc><lastmod>2026-12-31</lastmod><image:image><image:loc>https://aashisu.com/media/blog-how-to-book-indane-refill-bengaluru.jpg</image:loc></image:image></url>
+</urlset>
